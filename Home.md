@@ -14,7 +14,7 @@ Here is where I'll post the current goals of the project.
 
 - UI/Logic for actually playing the game (IP)
 
-    - Place Soldiers (IP)
+    - Place Soldiers (Done)
     - Move soldiers (Done)
     - Combat
     - Boat system
