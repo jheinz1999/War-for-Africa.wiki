@@ -17,7 +17,6 @@ Here is where I'll post the current goals of the project.
     - Place Soldiers (Done)
     - Move soldiers (IP)
     - Combat (IP)
-    - Boat system
 
 ***
 
@@ -37,6 +36,7 @@ Here is where I'll post the current goals of the project.
 
 - Enhanced game logic
 
+    - Boat System
     - Native Tribes
     - Chance cards
     - Multiplayer support
