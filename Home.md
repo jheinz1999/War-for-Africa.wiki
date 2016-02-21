@@ -18,6 +18,8 @@ Here is where I'll post the current goals of the project.
     - Move soldiers (IP)
     - Combat (IP)
 
+Progress: 88%
+
 ***
 
 ## Features yet to be implemented before beta release:
