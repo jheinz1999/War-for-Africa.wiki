@@ -16,5 +16,16 @@ Here is where I'll post the current goals of the project.
 
 ## Features yet to be implemented before beta release:
 
+- Title Screen
+
+    - Singleplayer button
+    - Multiplayer button
+    - Options button    
+    - Exit button
+
+- Options Menu
+
+    - Screen Resolution
+    - Audio
 
 
