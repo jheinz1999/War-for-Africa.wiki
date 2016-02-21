@@ -20,6 +20,8 @@ Here is where I'll post the current goals of the project.
 
 Progress: 88%
 
+Estimated Release: March 1, 2016
+
 ***
 
 ## Features yet to be implemented before beta release:
@@ -45,3 +47,6 @@ Progress: 88%
     - Alliances
     - General entity
 
+Progress: 0%
+
+Estimated Release: May 1, 2016
