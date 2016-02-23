@@ -40,13 +40,27 @@ Estimated Release: February 26, 2016
 
 - Enhanced game logic
 
-    - Boat System
+    - Cost for fighting
     - Native Tribes
-    - Chance cards
     - Multiplayer support
     - Alliances
-    - General entity
+    - Generals
 
 Progress: 0%
 
 Estimated Release: May 1, 2016
+
+***
+
+## Features yet to be implemented before full release:
+
+- Enhanced game logic
+
+    - Boat System
+    - Chance cards
+    - Multiple units
+
+- Pregame intro
+
+    - Explains how to play the game
+    - Explains game premise
