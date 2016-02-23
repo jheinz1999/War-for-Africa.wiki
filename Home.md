@@ -15,10 +15,10 @@ Here is where I'll post the current goals of the project.
 - UI/Logic for actually playing the game (IP)
 
     - Place Soldiers (Done)
-    - Move soldiers (IP)
+    - Move soldiers (Done)
     - Combat (IP)
 
-Progress: 96%
+Progress: 97%
 
 Estimated Release: February 26, 2016
 
