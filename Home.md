@@ -29,6 +29,7 @@ Estimated Release: February 26, 2016
 - Title Screen
 
     - Singleplayer button
+    - Hotseat button
     - Multiplayer button
     - Options button    
     - Exit button
@@ -42,7 +43,7 @@ Estimated Release: February 26, 2016
 
     - Cost for fighting
     - Native Tribes
-    - Multiplayer support
+    - Network support
     - Alliances
     - Generals
 
@@ -56,6 +57,7 @@ Estimated Release: May 1, 2016
 
 - Enhanced game logic
 
+    - AI
     - Boat System
     - Chance cards
     - Multiple units
