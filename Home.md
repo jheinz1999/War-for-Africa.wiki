@@ -49,7 +49,7 @@ Estimated Release: February 26, 2016
 
 Progress: 0%
 
-Estimated Release: May 1, 2016
+Estimated Release: April 15, 2016
 
 ***
 
@@ -66,3 +66,7 @@ Estimated Release: May 1, 2016
 
     - Explains how to play the game
     - Explains game premise
+
+Progress: 0%
+
+Estimated Release: July 1, 2016
