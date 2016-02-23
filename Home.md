@@ -18,9 +18,9 @@ Here is where I'll post the current goals of the project.
     - Move soldiers (IP)
     - Combat (IP)
 
-Progress: 88%
+Progress: 96%
 
-Estimated Release: March 1, 2016
+Estimated Release: February 26, 2016
 
 ***
 
