@@ -28,6 +28,7 @@ Estimated Release: February 26, 2016
 
 - Title Screen
 
+    - Animated background
     - Singleplayer button
     - Hotseat button
     - Multiplayer button
